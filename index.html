@@ -1,0 +1,1394 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ママワークス | おうちで、わたしらしく働こう。</title>
+  <meta name="description" content="在宅ワーク・時短求人多数掲載。子育てしながら自分らしく働ける求人が見つかるママワークス。登録無料。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+  <!-- Google Analytics GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1SM9EGD8YY"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-1SM9EGD8YY');
+  </script>
+  <style>
+    /* ========== Reset & Base ========== */
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: 'Noto Sans JP', sans-serif;
+      color: #3a3a3a;
+      background: #fff;
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+
+    /* ========== Utility ========== */
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+    .section-label {
+      display: inline-block;
+      font-family: 'Zen Maru Gothic', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: #ff6c7a;
+      background: rgba(255, 108, 122, 0.08);
+      padding: 4px 16px;
+      border-radius: 100px;
+      margin-bottom: 12px;
+    }
+    .section-title {
+      font-family: 'Zen Maru Gothic', sans-serif;
+      font-size: clamp(1.5rem, 4vw, 2rem);
+      font-weight: 700;
+      line-height: 1.5;
+      margin-bottom: 16px;
+      color: #2d2d2d;
+    }
+    .section-subtitle {
+      font-size: 0.95rem;
+      color: #777;
+      margin-bottom: 48px;
+    }
+    .text-center { text-align: center; }
+    .text-pink { color: #ff6c7a; }
+    .text-accent { color: #ff6c7a; font-weight: 700; }
+
+    /* ========== CTA Button ========== */
+    .cta-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: linear-gradient(135deg, #ff6c7a 0%, #ff8fa0 100%);
+      color: #fff;
+      font-family: 'Zen Maru Gothic', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      padding: 18px 48px;
+      border-radius: 100px;
+      box-shadow: 0 8px 32px rgba(255, 108, 122, 0.35);
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .cta-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 40px rgba(255, 108, 122, 0.45);
+    }
+    .cta-btn::after {
+      content: '';
+      position: absolute;
+      top: 0; left: -100%;
+      width: 100%; height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+      animation: shimmer 3s infinite;
+    }
+    @keyframes shimmer {
+      0% { left: -100%; }
+      100% { left: 100%; }
+    }
+    .cta-btn svg {
+      width: 20px; height: 20px;
+      fill: currentColor;
+    }
+    .cta-note {
+      font-size: 0.8rem;
+      color: #999;
+      margin-top: 12px;
+    }
+
+    /* ========== Header ========== */
+    .site-header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 999;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      padding: 14px 0;
+      box-shadow: 0 1px 12px rgba(0,0,0,0.04);
+    }
+    .site-header .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .header-logo img {
+      display: block;
+      height: 25px;
+      width: auto;
+    }
+    .header-cta {
+      display: inline-block;
+      background: linear-gradient(135deg, #ff6c7a 0%, #ff8fa0 100%);
+      color: #fff;
+      font-family: 'Zen Maru Gothic', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 8px 24px;
+      border-radius: 100px;
+      transition: all 0.3s ease;
+      box-shadow: 0 2px 12px rgba(255,108,122,0.2);
+    }
+    .header-cta:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 4px 16px rgba(255,108,122,0.35);
+    }
+
+    /* ========== Floating CTA (Mobile) ========== */
+    .floating-cta {
+      display: none;
+      position: fixed;
+      bottom: 0; left: 0; right: 0;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(12px);
+      padding: 12px 16px;
+      z-index: 1000;
+      box-shadow: 0 -4px 24px rgba(0,0,0,0.08);
+    }
+    .floating-cta .cta-btn {
+      width: 100%;
+      font-size: 1rem;
+      padding: 16px 24px;
+    }
+
+    /* ========== Hero / First View ========== */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      background: linear-gradient(160deg, #fff9f9 0%, #fff0f2 40%, #ffe8eb 100%);
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -20%; right: -10%;
+      width: 600px; height: 600px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255,181,188,0.3) 0%, transparent 70%);
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: -10%; left: -5%;
+      width: 400px; height: 400px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255,108,122,0.1) 0%, transparent 70%);
+    }
+    .hero .container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+      padding-top: 100px;
+      padding-bottom: 80px;
+    }
+    .hero-text { max-width: 520px; }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #fff;
+      border: 1px solid rgba(255,108,122,0.2);
+      border-radius: 100px;
+      padding: 6px 16px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #ff6c7a;
+      margin-bottom: 24px;
+      box-shadow: 0 2px 12px rgba(255,108,122,0.08);
+    }
+    .hero-badge::before {
+      content: '';
+      width: 8px; height: 8px;
+      background: #ff6c7a;
+      border-radius: 50%;
+      animation: pulse-dot 2s ease infinite;
+    }
+    @keyframes pulse-dot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
+    }
+    .hero h1 {
+      font-family: 'Zen Maru Gothic', sans-serif;
+      font-size: clamp(1.8rem, 5vw, 2.8rem);
+      font-weight: 700;
+      line-height: 1.4;
+      color: #2d2d2d;
+      margin-bottom: 20px;
+    }
+    .hero h1 .highlight {
+      background: linear-gradient(transparent 60%, rgba(255,181,188,0.4) 60%);
+      padding: 0 4px;
+    }
+    .hero-description {
+      font-size: 1rem;
+      color: #666;
+      margin-bottom: 32px;
+      line-height: 2;
+    }
+    .hero-stats {
+      display: flex;
+      gap: 32px;
+      margin-top: 40px;
+    }
+    .hero-stat {
+      text-align: center;
+    }
+    .hero-stat-number {
+      font-family: 'Zen Maru Gothic', sans-serif;
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: #ff6c7a;
+    }
+    .hero-stat-label {
+      font-size: 0.75rem;
+      color: #999;
+      margin-top: 4px;
+    }
+    .hero-visual {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .hero-image-wrapper {
+      position: relative;
+      width: 100%;
+      max-width: 420px;
+      aspect-ratio: 5 / 6;
+      border-radius: 32px;
+      overflow: hidden;
+      box-shadow: 0 20px 60px rgba(255,108,122,0.15);
+      background: linear-gradient(160deg, #fff5f6 0%, #ffe8eb 50%, #ffd6dc 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      padding: 40px;
+    }
+    .hero-illust-icon {
+      width: 100px; height: 100px;
+      background: linear-gradient(135deg, #ff6c7a, #ffb5bc);
+      border-radius: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3rem;
+      box-shadow: 0 8px 32px rgba(255,108,122,0.25);
+    }
+    .hero-illust-text {
+      font-family: 'Zen Maru Gothic', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #ff6c7a;
+      text-align: center;
+      line-height: 1.6;
+    }
+    .hero-illust-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+    }
+    .hero-illust-tag {
+      background: #fff;
+      color: #ff6c7a;
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 100px;
+      box-shadow: 0 2px 8px rgba(255,108,122,0.1);
+    }
+    .hero-float-card {
+      position: absolute;
+      background: #fff;
+      border-radius: 16px;
+      padding: 16px 20px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+      animation: float 6s ease-in-out infinite;
+    }
+    .hero-float-card.card-1 {
+      top: 10%; left: -40px;
+      animation-delay: 0s;
+    }
+    .hero-float-card.card-2 {
+      bottom: 15%; right: -40px;
+      animation-delay: 2s;
+    }
+    .hero-float-card .card-emoji { font-size: 1.5rem; margin-bottom: 4px; }
+    .hero-float-card .card-text { font-size: 0.75rem; font-weight: 600; color: #555; }
+    .hero-float-card .card-sub { font-size: 0.65rem; color: #999; }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+
+    /* ========== Pain Points / 悩み共感 ========== */
+    .pain {
+      padding: 100px 0;
+      background: #fff;
+    }
+    .pain-lead {
+      font-family: 'Zen Maru Gothic', sans-serif;
+      font-size: clamp(1.3rem, 3.5vw, 1.8rem);
+      font-weight: 700;
+      line-height: 1.7;
+      color: #2d2d2d;
+      margin-bottom: 48px;
+    }
+    .pain-cards {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      max-width: 800px;
+      margin: 0 auto 48px;
+    }
+    .pain-card {
+      background: #fff9f9;
+      border: 1px solid rgba(255,108,122,0.1);
+      border-radius: 16px;
+      padding: 28px 24px;
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .pain-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 24px rgba(255,108,122,0.1);
+    }
+    .pain-icon {
+      flex-shrink: 0;
+      width: 48px; height: 48px;
+      background: linear-gradient(135deg, #ff6c7a 0%, #ffb5bc 100%);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+    }
+    .pain-card-text {
+      font-size: 0.95rem;
+      font-weight: 600;
+      line-height: 1.6;
+    }
+    .pain-bridge {
+      font-family: 'Zen Maru Gothic', sans-serif;
+      font-size: clamp(1.1rem, 3vw, 1.4rem);
+      font-weight: 700;
+      color: #ff6c7a;
+      margin-top: 24px;
+      line-height: 1.8;
+    }
+    .pain-arrow {
+      margin: 32px auto;
+      width: 48px; height: 48px;
+      position: relative;
+    }
+    .pain-arrow::after {
+      content: '';
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%) rotate(45deg);
+      width: 16px; height: 16px;
+      border-right: 3px solid #ff6c7a;
+      border-bottom: 3px solid #ff6c7a;
+    }
+
+    /* ========== Numbers / 数字で見る ========== */
+    .numbers {
+      padding: 72px 0;
+      background: linear-gradient(135deg, #ff6c7a 0%, #ff8fa0 50%, #ffb5bc 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    .numbers::before {
+      content: '';
+      position: absolute;
+      top: -50%; left: -20%;
+      width: 400px; height: 400px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.06);
+    }
+    .numbers::after {
+      content: '';
+      position: absolute;
+      bottom: -30%; right: -10%;
+      width: 300px; height: 300px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.05);
+    }
+    .numbers .container { position: relative; z-index: 1; }
+    .numbers-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+    .number-item {
+      text-align: center;
+      color: #fff;
+      padding: 24px 16px;
+      border-radius: 16px;
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(4px);
+    }
+    .number-value {
+      font-family: 'Zen Maru Gothic', sans-serif;
+      font-size: clamp(2rem, 5vw, 2.8rem);
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 4px;
+    }
+    .number-value .unit {
+      font-size: 0.5em;
+      font-weight: 500;
+    }
+    .number-label {
+      font-size: 0.8rem;
+      opacity: 0.9;
+    }
+
+    /* ========== Recommend / こんな方に ========== */
+    .recommend {
+      padding: 80px 0;
+      background: #fff;
+    }
+    .recommend-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-top: 40px;
+    }
+    .recommend-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: #fff9f9;
+      border: 1px solid rgba(255,108,122,0.08);
+      border-radius: 14px;
+      padding: 20px 22px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .recommend-item:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(255,108,122,0.08);
+    }
+    .recommend-check {
+      flex-shrink: 0;
+      width: 28px; height: 28px;
+      background: linear-gradient(135deg, #ff6c7a 0%, #ffb5bc 100%);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .recommend-check svg {
+      width: 14px; height: 14px;
+      fill: #fff;
+    }
+    .recommend-text {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #3a3a3a;
+      line-height: 1.5;
+    }
+
+    /* ========== Features / 特徴 ========== */
+    .features {
+      padding: 100px 0;
+      background: linear-gradient(180deg, #fff5f6 0%, #fff 100%);
+    }
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+      margin-top: 48px;
+    }
+    .feature-card {
+      background: #fff;
+      border-radius: 20px;
+      padding: 40px 28px;
+      text-align: center;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.04);
+      border: 1px solid rgba(255,108,122,0.06);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .feature-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 16px 48px rgba(255,108,122,0.12);
+    }
+    .feature-number {
+      font-family: 'Zen Maru Gothic', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #ffb5bc;
+      letter-spacing: 0.1em;
+      margin-bottom: 16px;
+    }
+    .feature-icon {
+      width: 72px; height: 72px;
+      margin: 0 auto 20px;
+      background: linear-gradient(135deg, rgba(255,108,122,0.1) 0%, rgba(255,181,188,0.15) 100%);
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+    }
+    .feature-title {
+      font-family: 'Zen Maru Gothic', sans-serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: #2d2d2d;
+    }
+    .feature-desc {
+      font-size: 0.88rem;
+      color: #777;
+      line-height: 1.8;
+      margin-bottom: 16px;
+    }
+    .feature-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      justify-content: center;
+    }
+    .feature-tag {
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: #ff6c7a;
+      background: rgba(255,108,122,0.06);
+      padding: 4px 12px;
+      border-radius: 100px;
+      border: 1px solid rgba(255,108,122,0.12);
+    }
+
+    /* ========== Testimonials / お客様の声 ========== */
+    .testimonials {
+      padding: 100px 0;
+      background: #fff;
+    }
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+      margin-top: 48px;
+    }
+    .testimonial-card {
+      background: #fff;
+      border-radius: 20px;
+      padding: 32px;
+      border: 1px solid #f0f0f0;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .testimonial-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 40px rgba(0,0,0,0.06);
+    }
+    .testimonial-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    .testimonial-avatar {
+      width: 56px; height: 56px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #ffb5bc 0%, #ff6c7a 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 1.2rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .testimonial-info .name {
+      font-weight: 700;
+      font-size: 0.95rem;
+      margin-bottom: 2px;
+    }
+    .testimonial-info .meta {
+      font-size: 0.78rem;
+      color: #999;
+    }
+    .testimonial-body {
+      font-size: 0.9rem;
+      line-height: 1.9;
+      color: #555;
+      position: relative;
+      padding-left: 16px;
+      border-left: 3px solid #ffb5bc;
+      margin-bottom: 16px;
+    }
+    .testimonial-tag {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: #ff6c7a;
+      background: rgba(255,108,122,0.06);
+      padding: 3px 10px;
+      border-radius: 100px;
+      margin-right: 4px;
+    }
+    .testimonial-stars {
+      color: #ffb5bc;
+      font-size: 0.85rem;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+    }
+
+    /* ========== Steps / 導入フロー ========== */
+    .steps {
+      padding: 100px 0;
+      background: linear-gradient(180deg, #fff5f6 0%, #fff9f9 100%);
+    }
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+      margin-top: 48px;
+      position: relative;
+    }
+    .steps-grid::before {
+      content: '';
+      position: absolute;
+      top: 52px;
+      left: calc(16.66% + 24px);
+      right: calc(16.66% + 24px);
+      height: 2px;
+      background: linear-gradient(90deg, #ffb5bc, #ff6c7a, #ffb5bc);
+      z-index: 0;
+    }
+    .step-card {
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+    .step-number {
+      width: 64px; height: 64px;
+      margin: 0 auto 24px;
+      background: linear-gradient(135deg, #ff6c7a 0%, #ff8fa0 100%);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-family: 'Zen Maru Gothic', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      box-shadow: 0 4px 20px rgba(255,108,122,0.3);
+      position: relative;
+    }
+    .step-number::before {
+      content: 'STEP';
+      position: absolute;
+      top: -20px;
+      font-size: 0.6rem;
+      letter-spacing: 0.15em;
+      color: #ff6c7a;
+    }
+    .step-icon {
+      width: 80px; height: 80px;
+      margin: 0 auto 20px;
+      background: #fff;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.2rem;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.04);
+    }
+    .step-title {
+      font-family: 'Zen Maru Gothic', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: #2d2d2d;
+    }
+    .step-desc {
+      font-size: 0.85rem;
+      color: #777;
+      line-height: 1.8;
+    }
+
+    /* ========== FAQ ========== */
+    .faq {
+      padding: 100px 0;
+      background: #fff;
+    }
+    .faq-list {
+      max-width: 760px;
+      margin: 48px auto 0;
+    }
+    .faq-item {
+      border-bottom: 1px solid #f0f0f0;
+    }
+    .faq-question {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 24px 0;
+      cursor: pointer;
+      user-select: none;
+      width: 100%;
+      background: none;
+      border: none;
+      text-align: left;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #2d2d2d;
+      line-height: 1.6;
+    }
+    .faq-question:focus { outline: 2px solid #ff6c7a; outline-offset: 4px; border-radius: 4px; }
+    .faq-q-icon {
+      flex-shrink: 0;
+      width: 32px; height: 32px;
+      background: linear-gradient(135deg, #ff6c7a 0%, #ffb5bc 100%);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-family: 'Zen Maru Gothic', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+    .faq-toggle {
+      flex-shrink: 0;
+      margin-left: auto;
+      width: 28px; height: 28px;
+      position: relative;
+      transition: transform 0.3s ease;
+    }
+    .faq-toggle::before,
+    .faq-toggle::after {
+      content: '';
+      position: absolute;
+      top: 50%; left: 50%;
+      background: #ccc;
+      border-radius: 2px;
+      transition: all 0.3s ease;
+    }
+    .faq-toggle::before {
+      width: 14px; height: 2px;
+      transform: translate(-50%, -50%);
+    }
+    .faq-toggle::after {
+      width: 2px; height: 14px;
+      transform: translate(-50%, -50%);
+    }
+    .faq-item.open .faq-toggle::after {
+      transform: translate(-50%, -50%) rotate(90deg);
+      opacity: 0;
+    }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease, padding 0.4s ease;
+    }
+    .faq-item.open .faq-answer {
+      max-height: 300px;
+      padding-bottom: 24px;
+    }
+    .faq-answer-inner {
+      padding-left: 48px;
+      font-size: 0.9rem;
+      color: #666;
+      line-height: 1.9;
+    }
+
+    /* ========== Final CTA ========== */
+    .final-cta {
+      padding: 100px 0;
+      background: linear-gradient(160deg, #fff0f2 0%, #ffe4e8 50%, #fff5f6 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    .final-cta::before {
+      content: '';
+      position: absolute;
+      top: -50%; right: -20%;
+      width: 500px; height: 500px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255,108,122,0.1) 0%, transparent 70%);
+    }
+    .final-cta-content {
+      position: relative;
+      z-index: 1;
+    }
+    .final-cta h2 {
+      font-family: 'Zen Maru Gothic', sans-serif;
+      font-size: clamp(1.5rem, 4vw, 2.2rem);
+      font-weight: 700;
+      line-height: 1.6;
+      margin-bottom: 16px;
+      color: #2d2d2d;
+    }
+    .final-cta p {
+      font-size: 0.95rem;
+      color: #666;
+      margin-bottom: 40px;
+      line-height: 1.9;
+    }
+
+    /* ========== Footer ========== */
+    .footer {
+      padding: 40px 0;
+      background: #2d2d2d;
+      color: rgba(255,255,255,0.5);
+      font-size: 0.78rem;
+      text-align: center;
+    }
+    .footer-logo {
+      margin-bottom: 16px;
+      display: flex;
+      justify-content: center;
+    }
+    .footer-logo img {
+      height: 22px;
+      width: auto;
+    }
+
+    /* ========== Scroll Animation ========== */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ========== Responsive ========== */
+    @media (max-width: 900px) {
+      .hero .container {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding-top: 100px;
+      }
+      .hero-text { max-width: 100%; margin: 0 auto; }
+      .hero-visual { order: -1; margin-bottom: 24px; }
+      .hero-image-wrapper { max-width: 300px; aspect-ratio: 1; margin: 0 auto; }
+      .hero-float-card { display: none; }
+      .hero-stats { justify-content: center; }
+      .pain-cards { grid-template-columns: 1fr; }
+      .numbers-grid { grid-template-columns: repeat(2, 1fr); }
+      .recommend-grid { grid-template-columns: 1fr; max-width: 400px; margin-left: auto; margin-right: auto; }
+      .features-grid { grid-template-columns: 1fr; max-width: 400px; margin-left: auto; margin-right: auto; }
+      .testimonial-grid { grid-template-columns: 1fr; }
+      .steps-grid {
+        grid-template-columns: 1fr;
+        max-width: 360px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .steps-grid::before { display: none; }
+      .floating-cta { display: block; }
+      body { padding-bottom: 80px; }
+    }
+
+    @media (max-width: 600px) {
+      .section-title { font-size: 1.35rem; }
+      .hero h1 { font-size: 1.6rem; }
+      .cta-btn { font-size: 1rem; padding: 16px 36px; }
+      .feature-card, .testimonial-card { padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========== Header Logo ========== -->
+  <header class="site-header">
+    <div class="container">
+      <a href="https://mamaworks.jp/" class="header-logo">
+        <img src="mama_worker_logo.svg" alt="ママワークス" width="146" height="25">
+      </a>
+      <a href="https://mamaworks.jp/entry" class="header-cta">無料会員登録</a>
+    </div>
+  </header>
+
+  <!-- ========== Hero / First View ========== -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-text">
+        <div class="hero-badge">登録無料 / 在宅求人多数</div>
+        <h1>
+          おうちで、<br>
+          <span class="highlight">わたしらしく</span>働こう。
+        </h1>
+        <p class="hero-description">
+          子育てもキャリアも、どちらもあきらめなくていい。<br>
+          在宅・時短のお仕事が見つかる求人サイト<strong class="text-pink">「ママワークス」</strong>で、<br>
+          あなたらしい新しい働き方を始めませんか？
+        </p>
+        <a href="https://mamaworks.jp/entry" class="cta-btn">
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+          無料で会員登録する
+        </a>
+        <p class="cta-note">※ 登録は約1分で完了。費用は一切かかりません。</p>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-number">多数</div>
+            <div class="hero-stat-label">在宅ワーク求人</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-number">無料</div>
+            <div class="hero-stat-label">オンライン講座</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-number">簡単</div>
+            <div class="hero-stat-label">3ステップで登録</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-wrapper">
+          <div class="hero-illust-icon">&#x1F469;&#x200D;&#x1F4BB;</div>
+          <div class="hero-illust-text">在宅ワークで<br>自分らしく輝く</div>
+          <div class="hero-illust-tags">
+            <span class="hero-illust-tag">&#x1F3E0; 在宅OK</span>
+            <span class="hero-illust-tag">&#x23F0; 時短OK</span>
+            <span class="hero-illust-tag">&#x1F393; 講座無料</span>
+            <span class="hero-illust-tag">&#x1F4E9; スカウト</span>
+            <span class="hero-illust-tag">&#x1F4AA; スキル活用</span>
+            <span class="hero-illust-tag">&#x1F476; 子育て両立</span>
+          </div>
+        </div>
+        <div class="hero-float-card card-1">
+          <div class="card-emoji">&#x1F4BB;</div>
+          <div class="card-text">在宅ワーク</div>
+          <div class="card-sub">自宅でお仕事</div>
+        </div>
+        <div class="hero-float-card card-2">
+          <div class="card-emoji">&#x1F31F;</div>
+          <div class="card-text">スカウト機能</div>
+          <div class="card-sub">企業からオファーが届く</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Pain Points / 悩み共感 ========== -->
+  <section class="pain" id="pain">
+    <div class="container text-center">
+      <div class="fade-in">
+        <span class="section-label">PROBLEM</span>
+        <p class="pain-lead">
+          こんなお悩み、ありませんか？
+        </p>
+      </div>
+      <div class="pain-cards fade-in">
+        <div class="pain-card">
+          <div class="pain-icon">&#x1F614;</div>
+          <p class="pain-card-text">在宅ワークで<br><strong class="text-accent">安定した収入</strong>を得るのは<br>難しいと思っている</p>
+        </div>
+        <div class="pain-card">
+          <div class="pain-icon">&#x1F476;</div>
+          <p class="pain-card-text"><strong class="text-accent">子育て</strong>しながら<br>おうちで働きたい</p>
+        </div>
+        <div class="pain-card">
+          <div class="pain-icon">&#x23F0;</div>
+          <p class="pain-card-text"><strong class="text-accent">スキマ時間</strong>で<br>副業を始めたい</p>
+        </div>
+        <div class="pain-card">
+          <div class="pain-icon">&#x2728;</div>
+          <p class="pain-card-text">学んだ知識やスキルを<br><strong class="text-accent">活かして</strong>働きたい</p>
+        </div>
+      </div>
+      <div class="pain-arrow fade-in"></div>
+      <p class="pain-bridge fade-in">
+        そのお悩み、<strong>ママワークス</strong>が解決します。
+      </p>
+    </div>
+  </section>
+
+  <!-- ========== Numbers / 数字で見る ========== -->
+  <section class="numbers" id="numbers">
+    <div class="container">
+      <div class="numbers-grid fade-in">
+        <div class="number-item">
+          <div class="number-value">2,000<span class="unit">件以上</span></div>
+          <div class="number-label">掲載求人数</div>
+        </div>
+        <div class="number-item">
+          <div class="number-value">80<span class="unit">%以上</span></div>
+          <div class="number-label">在宅ワーク求人の割合</div>
+        </div>
+        <div class="number-item">
+          <div class="number-value">無料</div>
+          <div class="number-label">会員登録・利用料</div>
+        </div>
+        <div class="number-item">
+          <div class="number-value">約1<span class="unit">分</span></div>
+          <div class="number-label">かんたん登録</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Features / 特徴 ========== -->
+  <section class="features" id="features">
+    <div class="container text-center">
+      <div class="fade-in">
+        <span class="section-label">FEATURES</span>
+        <h2 class="section-title">ママワークスが<br class="sp-only">選ばれる<span class="text-pink"> 3つの理由</span></h2>
+        <p class="section-subtitle">在宅で働くあなたを、しっかりサポートします。</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card fade-in">
+          <div class="feature-number">POINT 01</div>
+          <div class="feature-icon">&#x1F3E0;</div>
+          <h3 class="feature-title">在宅で働ける<br>求人が多数</h3>
+          <p class="feature-desc">ブランクがある方も、今までのスキルやご経験を活かして働きたい方も。短時間から在宅で働ける求人を多数掲載しています。あなたのライフスタイルに合った働き方がきっと見つかります。</p>
+          <div class="feature-tags">
+            <span class="feature-tag">フルリモート</span>
+            <span class="feature-tag">時短OK</span>
+            <span class="feature-tag">未経験歓迎</span>
+          </div>
+        </div>
+        <div class="feature-card fade-in">
+          <div class="feature-number">POINT 02</div>
+          <div class="feature-icon">&#x1F393;</div>
+          <h3 class="feature-title">在宅ワークを始める<br>機能が充実</h3>
+          <p class="feature-desc">会員登録後、オンライン講座を無料で受講できます。プロフィールを充実させれば、企業からスカウトメールが届くことも。初めての在宅ワークでも安心してスタートできます。</p>
+          <div class="feature-tags">
+            <span class="feature-tag">無料講座</span>
+            <span class="feature-tag">スカウト機能</span>
+            <span class="feature-tag">充実マイページ</span>
+          </div>
+        </div>
+        <div class="feature-card fade-in">
+          <div class="feature-number">POINT 03</div>
+          <div class="feature-icon">&#x1F4AA;</div>
+          <h3 class="feature-title">スキマ時間でも<br>戦力として期待</h3>
+          <p class="feature-desc">在宅ワーカーをチームの一員として考えている企業が多く、リーダーや役職者として活躍している方も。短時間勤務でも、やりがいのあるポジションで働けます。</p>
+          <div class="feature-tags">
+            <span class="feature-tag">キャリアアップ</span>
+            <span class="feature-tag">チームの一員</span>
+            <span class="feature-tag">やりがい</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Recommend / こんな方におすすめ ========== -->
+  <section class="recommend" id="recommend">
+    <div class="container text-center">
+      <div class="fade-in">
+        <span class="section-label">RECOMMEND</span>
+        <h2 class="section-title">こんな方に<span class="text-pink">おすすめ</span>です</h2>
+      </div>
+      <div class="recommend-grid fade-in">
+        <div class="recommend-item">
+          <div class="recommend-check"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></div>
+          <div class="recommend-text">子育てや家事のスキマ時間で働きたい方</div>
+        </div>
+        <div class="recommend-item">
+          <div class="recommend-check"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></div>
+          <div class="recommend-text">通勤時間をなくして効率よく働きたい方</div>
+        </div>
+        <div class="recommend-item">
+          <div class="recommend-check"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></div>
+          <div class="recommend-text">ブランクがあるけれど社会復帰したい方</div>
+        </div>
+        <div class="recommend-item">
+          <div class="recommend-check"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></div>
+          <div class="recommend-text">これまでの経験やスキルを活かしたい方</div>
+        </div>
+        <div class="recommend-item">
+          <div class="recommend-check"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></div>
+          <div class="recommend-text">副業・Wワークで収入を増やしたい方</div>
+        </div>
+        <div class="recommend-item">
+          <div class="recommend-check"><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg></div>
+          <div class="recommend-text">介護や看護と両立しながら働きたい方</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Testimonials / お客様の声 ========== -->
+  <section class="testimonials" id="voice">
+    <div class="container text-center">
+      <div class="fade-in">
+        <span class="section-label">VOICE</span>
+        <h2 class="section-title">利用者の<span class="text-pink">リアルな声</span></h2>
+        <p class="section-subtitle">ママワークスで新しい働き方を見つけた方々をご紹介します。</p>
+      </div>
+      <div class="testimonial-grid">
+        <div class="testimonial-card fade-in">
+          <div class="testimonial-header">
+            <div class="testimonial-avatar">C</div>
+            <div class="testimonial-info">
+              <div class="name">ちかこさん</div>
+              <div class="meta">42歳 / 在宅ワーク歴5年</div>
+            </div>
+          </div>
+          <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-body">2017年から約5年間、在宅ワークでお仕事をしています。子育てとプライベートの時間をしっかり取れていますので、どちらか一つに絞らなくてもいいというのが、今の在宅ワークのすごくいいところだなと思っています。</p>
+          <div>
+            <span class="testimonial-tag">子育て両立</span>
+            <span class="testimonial-tag">5年継続</span>
+          </div>
+        </div>
+        <div class="testimonial-card fade-in">
+          <div class="testimonial-header">
+            <div class="testimonial-avatar">T</div>
+            <div class="testimonial-info">
+              <div class="name">たみかさん</div>
+              <div class="meta">20歳 / 専門学生</div>
+            </div>
+          </div>
+          <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-body">ミュージカルの勉強のため専門学校に通っています。時間の余裕が正直あるわけではないので、外でのアルバイトだと厳しいところがありました。帰ってきてすぐにパソコンを開いて始められる在宅ワークに助かっています。</p>
+          <div>
+            <span class="testimonial-tag">学業と両立</span>
+            <span class="testimonial-tag">スキマ時間活用</span>
+          </div>
+        </div>
+        <div class="testimonial-card fade-in">
+          <div class="testimonial-header">
+            <div class="testimonial-avatar">I</div>
+            <div class="testimonial-info">
+              <div class="name">いむれさん</div>
+              <div class="meta">46歳 / 介護と両立</div>
+            </div>
+          </div>
+          <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-body">離れて暮らしている両親の介護の可能性も出てきたので、その時に備え実家でも働けるように在宅ワークを選択しました。在宅ワークであれば、バランスよくキャリアも積めると感じています。</p>
+          <div>
+            <span class="testimonial-tag">介護と両立</span>
+            <span class="testimonial-tag">キャリア継続</span>
+          </div>
+        </div>
+        <div class="testimonial-card fade-in">
+          <div class="testimonial-header">
+            <div class="testimonial-avatar">S</div>
+            <div class="testimonial-info">
+              <div class="name">さわさん</div>
+              <div class="meta">38歳 / スキルアップ中</div>
+            </div>
+          </div>
+          <div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-body">自分の単価を上げていくことを意識して、ライティングを学んだり、マーケティングを学んだり、自分のスキルを上げて単価を上げていきました。在宅でもスキルアップを実感できています。</p>
+          <div>
+            <span class="testimonial-tag">スキルアップ</span>
+            <span class="testimonial-tag">単価UP</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Steps / 導入フロー ========== -->
+  <section class="steps" id="steps">
+    <div class="container text-center">
+      <div class="fade-in">
+        <span class="section-label">HOW TO START</span>
+        <h2 class="section-title">かんたん<span class="text-pink"> 3ステップ</span>で始められます</h2>
+        <p class="section-subtitle">登録から応募まで、すべて無料でご利用いただけます。</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card fade-in">
+          <div class="step-number">01</div>
+          <div class="step-icon">&#x1F4DD;</div>
+          <h3 class="step-title">まずは会員登録</h3>
+          <p class="step-desc">求人へのご応募には会員登録（無料）が必要です。登録はかんたん3ステップ。</p>
+        </div>
+        <div class="step-card fade-in">
+          <div class="step-number">02</div>
+          <div class="step-icon">&#x1F50D;</div>
+          <h3 class="step-title">求人を探して応募</h3>
+          <p class="step-desc">「働き方」「雇用形態」「職種」「都道府県」の4つから検索。気になる求人に応募しましょう。</p>
+        </div>
+        <div class="step-card fade-in">
+          <div class="step-number">03</div>
+          <div class="step-icon">&#x1F4E9;</div>
+          <h3 class="step-title">企業から連絡をもらう</h3>
+          <p class="step-desc">企業からメールが届き、採用フローに沿って面接などに進みます。</p>
+        </div>
+      </div>
+      <div class="fade-in" style="margin-top: 56px;">
+        <a href="https://mamaworks.jp/entry" class="cta-btn">
+          <svg viewBox="0 0 24 24" style="width:20px;height:20px;fill:currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+          無料で会員登録する
+        </a>
+        <p class="cta-note">※ 約1分で完了。費用は一切かかりません。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FAQ ========== -->
+  <section class="faq" id="faq">
+    <div class="container text-center">
+      <div class="fade-in">
+        <span class="section-label">FAQ</span>
+        <h2 class="section-title">よくある<span class="text-pink">ご質問</span></h2>
+      </div>
+      <div class="faq-list fade-in">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-q-icon">Q</span>
+            <span>応募から面接までどのくらいの日数ですか？</span>
+            <span class="faq-toggle"></span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">企業様によって異なりますが、おおよそ1〜2週間程度となります。</div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-q-icon">Q</span>
+            <span>企業からの面接日などの連絡はどのように来ますか？</span>
+            <span class="faq-toggle"></span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">マイページの「企業からの連絡」に届きます。ご登録いただいているメールアドレス宛に通知が届きますので、マイページにログインしてご確認ください。</div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-q-icon">Q</span>
+            <span>マイページでできることはなんですか？</span>
+            <span class="faq-toggle"></span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">経歴・資格・スキル・家庭状況の記入のほか、応募した企業一覧をご覧いただけます。お問い合わせや応募した企業との連絡のやり取りもマイページで行うことができます。</div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-q-icon">Q</span>
+            <span>早くお仕事を開始したいのですが、どうすればいいですか？</span>
+            <span class="faq-toggle"></span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">マイページより、プロフィール・経歴・スキルなどをご記入いただくと、スカウトメールが届きやすくなったり、応募後の決定率が高くなったりします。ぜひ、詳しくご記入ください。</div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-q-icon">Q</span>
+            <span>ママではありませんが、会員登録できますか？</span>
+            <span class="faq-toggle"></span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">ママワークスはママをメインターゲットとした求人サイトですが、未婚の方や男性の方もご利用いただけます。</div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-q-icon">Q</span>
+            <span>企業側は、会員情報がどこまで閲覧可能なのでしょうか？</span>
+            <span class="faq-toggle"></span>
+          </button>
+          <div class="faq-answer" role="region">
+            <div class="faq-answer-inner">性別・年齢・経歴・スキル・家庭状況にご記入いただいたものが閲覧可能です。メールアドレス・お名前はご応募された企業様のみが閲覧できる状態となっております。</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Final CTA ========== -->
+  <section class="final-cta" id="cta">
+    <div class="container text-center final-cta-content">
+      <div class="fade-in">
+        <h2>おうちで働く、<br>新しいわたしへ。</h2>
+        <p>
+          在宅ワークで、子育ても、スキルアップも、自分の時間も。<br>
+          ママワークスで、あなたらしい働き方を見つけてみませんか？
+        </p>
+        <a href="https://mamaworks.jp/entry" class="cta-btn">
+          <svg viewBox="0 0 24 24" style="width:20px;height:20px;fill:currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+          無料で会員登録する
+        </a>
+        <p class="cta-note">※ 約1分で完了。費用は一切かかりません。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Footer ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-logo">
+        <img src="mama_worker_logo.svg" alt="ママワークス" width="146" height="25" style="filter: brightness(0) invert(1); opacity: 0.9;">
+      </div>
+      <p>&copy; MamaWorks All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ========== Floating CTA (Mobile) ========== -->
+  <div class="floating-cta" id="floatingCta">
+    <a href="https://mamaworks.jp/entry" class="cta-btn">無料で会員登録する</a>
+  </div>
+
+  <!-- ========== JavaScript ========== -->
+  <script>
+    // Scroll animation (Intersection Observer)
+    const fadeEls = document.querySelectorAll('.fade-in');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => {
+            entry.target.classList.add('visible');
+          }, i * 80);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    fadeEls.forEach(el => observer.observe(el));
+
+    // FAQ accordion
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.parentElement;
+        const isOpen = item.classList.contains('open');
+        // Close all
+        document.querySelectorAll('.faq-item').forEach(i => {
+          i.classList.remove('open');
+          i.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+        });
+        // Toggle current
+        if (!isOpen) {
+          item.classList.add('open');
+          btn.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    // Floating CTA show/hide on mobile
+    const floatingCta = document.getElementById('floatingCta');
+    const heroSection = document.querySelector('.hero');
+    if (floatingCta && heroSection) {
+      const floatObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          floatingCta.style.transform = entry.isIntersecting ? 'translateY(100%)' : 'translateY(0)';
+          floatingCta.style.transition = 'transform 0.3s ease';
+        });
+      }, { threshold: 0.3 });
+      floatObserver.observe(heroSection);
+    }
+  </script>
+</body>
+</html>
